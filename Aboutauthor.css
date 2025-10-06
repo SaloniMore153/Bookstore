@@ -1,0 +1,725 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+
+    background-color: rgb(242, 245, 247);
+}
+
+#navbar {
+    display: none;
+}
+
+#header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-top: 30px;
+    margin-bottom: 20px;
+
+
+}
+
+#header div img {
+    width: 70%;
+    margin-left: 10px;
+}
+
+#menu {
+    text-align: center;
+    color: blue;
+}
+
+.icons {
+    display: flex;
+    align-items: center;
+    color: blue;
+
+}
+
+#about-author {
+
+    background-color: #f2f5f7;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+#about-author>div {
+
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+#about-author h2 {
+    font-size: 4em;
+    font-family: Georgia, serif;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 25px;
+}
+
+
+#about-author p {
+    font-size: 1.2em;
+    line-height: 1.6;
+    color: #555;
+    margin: 0 auto;
+    max-width: 650px;
+}
+
+
+#Author-info {
+
+
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding: 30px 10px 40px 10px;
+    min-height: auto;
+}
+
+.Author-images-row {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    width: 100%;
+    max-width: 300px;
+
+    margin-bottom: 20px;
+    z-index: 2;
+}
+
+
+.Author-image,
+.Author-pic {
+    width: 50%;
+    height: auto;
+    overflow: hidden;
+    margin: 0;
+}
+
+.Author-image img,
+.Author-pic img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}
+
+
+
+.Author-content {
+    width: 100%;
+    max-width: 300px;
+    margin-top: 0;
+    padding: 0 10px;
+    text-align: center;
+    color: black;
+    z-index: 1;
+}
+
+.Author-content i {
+    font-size: 2em;
+    color: #66b5e0;
+    margin-bottom: 5px;
+    display: block;
+}
+
+.Author-content h4 {
+    font-size: 1.1em;
+    line-height: 1.5;
+    color: black;
+    font-weight: normal;
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+}
+
+.Author-content h3 {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    display: block;
+    font-size: 1em;
+    text-transform: uppercase;
+    font-weight: bold;
+    color: blueviolet;
+    margin-top: 5px;
+
+}
+
+
+#winning {
+    background-color: #f2f5f7;
+    /* Light off-white background */
+    padding: 40px 10px;
+    /* Reduced vertical and horizontal padding for 320px */
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* Center the Heading and Information blocks */
+}
+
+.Heading {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 25px;
+    /* Space below the title */
+}
+
+.Heading h2 {
+    font-size: 2em;
+    /* Readable size for the title */
+    font-family: Georgia, serif;
+    font-weight: bold;
+    color: #333;
+    margin: 0;
+}
+
+
+.Information {
+    max-width: 280px;
+    margin: 0 auto;
+    /* Keep text aligned left for readability */
+}
+
+.Information p {
+    font-size: 1em;
+    line-height: 1.6;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+#stats-section {
+    padding: 50px 10px;
+    max-width: 600px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-gap: 20px 10px;
+    text-align: center;
+}
+
+.stat-item {
+    /* Default for all stat items */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 0;
+}
+
+
+.stat-item.large-stat {
+
+    grid-column: 1 / -1;
+    margin-bottom: 20px;
+}
+
+
+.stat-item.small-stat:first-of-type {
+
+    grid-column: 1 / 2;
+}
+
+.stat-item.small-stat:last-of-type {
+
+    grid-column: 2 / 3;
+}
+
+
+.stat-item .number {
+    font-size: 3.5em;
+    font-weight: bold;
+    color: #333;
+    line-height: 1;
+}
+
+.stat-item .label {
+    font-size: 0.8em;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #555;
+    margin-top: 5px;
+}
+
+
+#Awards {
+    background-color: #f2f5f7;
+    padding: 40px 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#Awards>div {
+    width: 100%;
+    margin-bottom: 30px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0;
+    text-align: center;
+}
+
+#Awards img {
+    width: 80px;
+    margin-bottom: 10px;
+
+
+    grid-column: auto;
+    align-self: auto;
+}
+
+#Awards h4,
+#Awards p {
+
+    grid-column: auto;
+    margin: 0;
+    padding: 0 10px;
+    max-width: 90%;
+}
+
+
+#Awards h4 {
+    margin-bottom: 5px !important;
+}
+
+body {
+    font-family: sans-serif;
+    color: #333;
+    line-height: 1.6;
+}
+
+#dates {
+    width: 100%;
+    max-width: 450px;
+    margin: 30px auto;
+    position: relative;
+    padding: 20px 0;
+}
+
+
+#dates>div {
+
+    margin-bottom: 35px;
+    position: relative;
+    padding-left: 15px;
+}
+
+
+#dates h5:first-child {
+    font-size: 1.1em;
+    font-weight: 500;
+    color: rgb(189, 156, 189);
+    margin: 0 0 5px 0;
+}
+
+#dates h4 {
+    font-size: 1.3em;
+    font-weight: 600;
+    margin: 0 0 8px 0;
+    color: #000;
+}
+
+#dates h5:last-child {
+    font-size: 0.95em;
+    color: #444;
+    font-weight: normal;
+    margin: 0;
+    padding-right: 10px;
+}
+
+#para {
+    background-color: white;
+    padding: 30px 10px;
+    margin: 40px auto;
+    max-width: 350px;
+    text-align: center;
+}
+
+
+
+
+#footer {
+    background-color: black;
+    color: white;
+    padding: 30px 20px 10px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+
+#footer>div:first-child {
+
+    margin-bottom: 20px;
+}
+
+#footer img {
+
+    width: 150px;
+    height: auto;
+    filter: invert(1);
+}
+
+
+#nav {
+    margin-bottom: 25px;
+}
+
+#nav nav {
+
+    display: flex;
+    flex-direction: column;
+}
+
+#nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 0.95em;
+    margin: 5px 0;
+    font-family: 'Times New Roman', Times, serif;
+    transition: color 0.2s;
+}
+
+#nav a:hover {
+    color: #ecf0f1;
+}
+
+
+
+#socail_media {
+    margin-bottom: 25px;
+    display: flex;
+    gap: 20px;
+
+}
+
+#socail_media i {
+    font-size: 1.2em;
+    color: white !important;
+}
+
+.copywrite {
+
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 10px;
+    width: 100%;
+}
+
+.copywrite p {
+    margin: 0;
+    font-size: 0.85em;
+    color: #bdc3c7;
+}
+
+@media only screen and (min-width: 768px) {
+
+    body {
+        border: none;
+    }
+
+    #navbar {
+        display: block;
+
+    }
+
+    #navbar a {
+        color: #333;
+        font-weight: 500;
+        text-decoration: none;
+        font-family: Arial, sans-serif;
+        padding: 0 20px;
+    }
+
+    #header {
+        max-width: 100%;
+        margin: 10px auto;
+
+
+        text-decoration: none;
+    }
+
+    #menu {
+        display: none;
+        color: black;
+    }
+
+
+    #header div img {
+        width: 100%;
+        max-width: 180px;
+        margin-left: 0;
+    }
+
+    #Author-info {
+        flex-direction: row;
+        justify-content: center;
+        align-items: flex-start;
+        padding: 50px 20px;
+    }
+
+    .Author-images-row {
+        width: 100%;
+        max-width: 400px;
+        margin-right: 30px;
+        margin-bottom: 0;
+    }
+
+    .Author-content {
+        width: 100%;
+        max-width: 400px;
+        text-align: left;
+        margin-top: 20px;
+    }
+
+
+    #winning {
+        padding: 60px 20px;
+        
+    }
+
+    .Heading h2 {
+        font-size: 2.5em;
+        
+    }
+
+    .Information {
+        max-width: 700px;
+        
+    }
+
+    .Information p {
+        font-size: 1em;
+        
+        margin-bottom: 20px;
+    }
+
+    #stats-section {
+
+        display: flex;
+
+
+        margin: 0 auto;
+        max-width: 700px;
+
+
+        justify-content: space-around;
+
+
+        align-items: flex-start;
+
+
+        padding: 30px 0;
+
+
+    }
+
+    .stat-item {
+
+        flex: 1;
+        text-align: center;
+        padding: 0 15px;
+    }
+
+
+    .stat-item .number {
+        font-size: 3.5em;
+        font-weight: 700;
+        color: #000;
+        line-height: 1;
+        margin-bottom: 5px;
+    }
+
+    .stat-item .label {
+        font-size: 0.85em;
+        color: #555;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+    }
+
+    .award-badge-section {
+        text-align: center;
+        margin-top: 40px;
+        margin-bottom: 50px;
+    }
+
+
+    #Awards {
+
+        max-width: 1000px;
+        margin: 40px auto;
+        padding: 0 20px;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 40px 80px;
+        font-family: sans-serif;
+        color: #333;
+    }
+
+
+    #Awards>div {
+        text-align: center;
+    }
+
+
+
+    #Awards img {
+        width: 80px;
+        height: auto;
+        margin-bottom: 10px;
+
+    }
+
+
+    #Awards h4,
+    #Awards p {
+        margin: 0;
+        padding: 0;
+        max-width: 100%;
+    }
+
+
+    #Awards h4 {
+        font-size: 1.15em;
+        font-weight: 600;
+        color: #000;
+        margin-bottom: 5px !important;
+    }
+
+
+
+        #Awards p {
+            font-size: 0.95em;
+            line-height: 1.6;
+            color: #555;
+        }
+
+      
+            #Awards {
+              
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+        
+    
+    
+    #dates {
+        
+        max-width: 600px;
+        
+        margin: 0 auto;
+        padding: 30px 20px;
+        font-family: sans-serif;
+        color: #333;
+    }
+
+    
+    #dates>div {
+       
+        margin-bottom: 50px;
+        position: relative;
+        
+        padding-left: 0;
+    }
+    #dates h5:first-child {
+        font-size: 1.05em;
+        font-weight: 500;
+        
+        color: #000;
+        margin: 0 0 5px 0;
+    }
+    #dates h4 {
+        font-size: 1.35em;
+        font-weight: 600;
+        margin: 0 0 10px 0;
+        color: #000;
+    }
+
+    #dates h5:last-child {
+        font-size: 1em;
+        color: #444;
+        font-weight: normal;
+        margin: 0;
+        
+        line-height: 1.6;
+        padding-right: 10px;
+    }
+
+    #para {
+        max-width: 500px;
+        margin: 30px auto;
+        padding: 40px 30px;
+    }
+
+    #para h2 {
+        font-size: 1.5em;
+    }
+
+    #footer {
+
+        width: 100%;
+        padding-right: 60px;
+        padding-bottom: 40px;
+        padding-left: 60px;
+        padding-right: 60px;
+    }
+
+    #footer>div:first-child {
+
+        display: none;
+    }
+
+
+    #footer-main-content {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        max-width: 1200px;
+        width: 100%;
+        margin-bottom: 40px;
+    }
+
+
+    .footer-logo {
+        width: 150px;
+        text-align: left;
+
+        font-size: 1.5em;
+        font-weight: bold;
+        color: white;
+    }
+
+    #nav {
+        margin-bottom: 0;
+        flex-grow: 1;
+        text-align: center;
+    }
+
+    #nav nav {
+
+        flex-direction: row;
+        justify-content: center;
+        gap: 30px;
+    }
+
+    #socail_media {
+        margin-bottom: 0;
+        gap: 25px;
+    }
+
+    .copywrite {
+
+        padding-top: 10px;
+    }
+}

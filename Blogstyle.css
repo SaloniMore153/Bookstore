@@ -1,0 +1,611 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    background-color: rgb(242, 245, 247);
+}
+
+#navbar {
+    display: none;
+}
+
+#header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-top: 30px;
+    margin-bottom: 20px;
+   
+}
+
+
+#header div img {
+    width: 70%;
+    margin-left: 10px;
+}
+
+#menu {
+    text-align: center;
+    color: blue;
+}
+
+.icons {
+    display: flex;
+    align-items: center;
+    color: blue;
+
+}
+
+.blog-container {
+    max-width: 320px;
+    margin: 0 auto;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); 
+    
+}
+
+.blog-post {
+    padding: 20px;
+    border-bottom: 1px solid #eee; 
+}
+
+
+
+
+.post-image {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.post-content {
+    padding: 0;
+}
+
+.blog-post h2 {
+    font-size: 1.3em;
+    font-weight: normal;
+    margin: 0 0 5px 0;
+    color: #333;
+}
+
+.post-meta {
+    font-size: 0.8em;
+    color: #999;
+    margin-bottom: 15px;
+}
+
+.excerpt {
+    font-size: 0.9em;
+    line-height: 1.5;
+    color: #444;
+}
+
+.read-more {
+    display: inline-block;
+    margin-top: 10px;
+    font-size: 0.9em;
+    color: #007bff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#para {
+  padding: 30px 20px;
+    background-color:rgb(251, 241, 251);
+    border-top: 1px solid #eee;
+    
+  
+    margin-top: 20px; 
+}
+
+
+.para-content {
+    text-align: center;
+}
+
+/* Style for the main title */
+.para-content h2 {
+    /* Simulating the classic font and size from the image */
+    font-family: 'Times New Roman', serif;
+    font-size: 2em;
+    font-weight: bold;
+    margin: 0 0 15px 0;
+    color: #333;
+}
+
+
+.para-content p {
+    font-size: 0.9em;
+    line-height: 1.4;
+    color: #555;
+    margin-bottom: 25px;
+}
+
+
+.subscribe-form {
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+    width: 100%;
+}
+
+
+.subscribe-form input[type="email"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    box-sizing: border-box; 
+    text-align: left;
+    font-size: 0.9em;
+}
+
+
+.subscribe-form button[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    background-color: transparent; 
+    color: #333;
+    border: 1px solid #333; 
+    font-size: 1em;
+    cursor: pointer;
+    text-transform: uppercase;
+    font-weight: bold;
+    box-sizing: border-box;
+}
+
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    border: 0;
+}
+
+.subscribe-form button[type="submit"]:hover {
+    background-color: #eee;
+}
+
+#footer {
+    background-color: black;
+    color: white;
+    padding: 30px 20px 10px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+
+#footer>div:first-child {
+
+    margin-bottom: 20px;
+}
+
+#footer img {
+
+    width: 150px;
+    height: auto;
+    filter: invert(1);
+}
+
+
+#nav {
+    margin-bottom: 25px;
+}
+
+#nav nav {
+
+    display: flex;
+    flex-direction: column;
+}
+
+#nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 0.95em;
+    margin: 5px 0;
+    font-family: 'Times New Roman', Times, serif;
+    transition: color 0.2s;
+}
+
+#nav a:hover {
+    color: #ecf0f1;
+}
+
+
+
+#socail_media {
+    margin-bottom: 25px;
+    display: flex;
+    gap: 20px;
+
+}
+
+#socail_media i {
+    font-size: 1.2em;
+    color: white !important;
+}
+
+
+
+.copywrite {
+
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 10px;
+    width: 100%;
+}
+
+.copywrite p {
+    margin: 0;
+    font-size: 0.85em;
+    color: #bdc3c7;
+}
+
+@media screen and (min-width: 768px) {
+     body {
+        border: none;
+    }
+
+    #navbar {
+        display: block;
+
+    }
+
+    #navbar a {
+        color: #333;
+        font-weight: 500;
+        text-decoration: none;
+        font-family: Arial, sans-serif;
+        padding: 0 20px;
+    }
+
+    #header {
+        max-width: 100%;
+        margin: 10px auto;
+
+
+        text-decoration: none;
+    }
+
+    #menu {
+        display: none;
+        color: black;
+    }
+
+
+    #header div img {
+        width: 100%;
+        max-width: 180px;
+        margin-left: 0;
+    }
+
+    
+    
+    .blog-container {
+        max-width: 850px; 
+        box-shadow: 0 0 18px rgba(0, 0, 0, 0.2); 
+    }
+
+    
+    .blog-post {
+        padding: 40px 60px; 
+    }
+    
+    
+    #para {
+        padding: 50px 80px; 
+    }
+    
+  
+    .post-title {
+        font-size: 2em; 
+    }
+    
+    .post-excerpt, .post-meta {
+        font-size: 1.1em; 
+
+    .subscribe-title {
+        font-size: 3.5em; 
+    }
+
+    
+    #para {
+        
+        padding: 70px 40px; 
+        background-color: #f7f7f7;
+        border-top: none;
+    }
+
+   
+    .para-content h2 {
+        font-family: 'Times New Roman', Times, serif;
+        
+        font-size: 2.5em; 
+        font-weight: normal; 
+        margin-bottom: 15px;
+    }
+
+    
+    .para-content p {
+        font-size: 1em;
+        
+        max-width: 550px; 
+        margin: 0 auto 30px auto;
+    }
+
+    
+    .subscribe-form {
+        display: flex; 
+        flex-direction: row; 
+        justify-content: center; 
+        align-items: stretch; 
+       
+        max-width: 500px; 
+        margin: 0 auto;
+    }
+    .subscribe-form input[type="email"] {
+        flex-grow: 1; 
+        
+        padding: 12px 15px; 
+        margin-bottom: 0; 
+        border: 1px solid #ccc;
+        border-right: none;
+        font-size: 1em;
+      
+        height: 48px; 
+        box-sizing: border-box;
+    }
+
+    
+    .subscribe-form button[type="submit"] {
+       
+        width: 130px; 
+        padding: 0;
+        background-color: transparent; 
+        color: #333;
+        border: 1px solid #ccc;
+        font-size: 0.9em; 
+        font-weight: normal;
+        text-transform: none;
+        
+        height: 48px; 
+        box-sizing: border-box;
+    }
+
+    .subscribe-form button[type="submit"]:hover {
+        background-color: #eee;
+    }
+}
+
+    #footer {
+
+    width: 100%;
+    padding-right: 60px;
+    padding-bottom: 40px;
+    padding-left: 60px;
+    padding-right: 60px;
+}
+
+#footer>div:first-child {
+
+    display: none;
+}
+
+
+#footer-main-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    width: 100%;
+    margin-bottom: 30px;
+}
+
+
+.footer-logo {
+    width: 150px;
+    text-align: left;
+
+    font-size: 1.5em;
+    font-weight: bold;
+    color: white;
+}
+
+#nav {
+    margin-bottom: 0;
+    flex-grow: 1;
+    text-align: center;
+}
+
+#nav nav {
+
+    flex-direction: row;
+    justify-content: center;
+    gap: 30px;
+}
+
+#socail_media {
+    margin-bottom: 0;
+    gap: 25px;
+}
+
+.copywrite {
+
+    padding-top: 15px;
+}
+
+
+    
+
+@media only screen and  (min-width: 1200px) {
+
+
+
+    body {
+
+        max-width: 100%;
+    }
+
+
+
+
+    #header {
+        width: 100%;
+        margin: 50px auto 30px;
+        padding: 0 40px;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+
+    #menu {
+        display: none;
+    }
+
+    #navbar {
+        display: flex;
+        flex-grow: 1;
+        justify-content: center;
+
+        text-decoration: none;
+    }
+
+    #navbar a {
+        color: #333;
+        font-weight: 500;
+        text-decoration: none;
+        font-family: Arial, sans-serif;
+        padding: 0 20px;
+
+    }
+
+
+    #header div img {
+        width: 100%;
+        max-width: 180px;
+    }
+
+
+    .icons {
+        margin-left: 40px;
+    }
+
+    
+    
+    .site-header {
+        display: none;
+    }
+    
+  
+
+
+    .blog-container {
+        max-width: 1200px; 
+        box-shadow: none; 
+        min-height: auto;
+    }
+
+    
+    .blog-post {
+        padding: 50px 180px; 
+        border-bottom: none; 
+        text-align: center;
+    }
+    
+
+    .post-title {
+        font-family: 'Times New Roman', Times, serif; 
+        font-size: 2.5em;
+        font-weight: normal; 
+        margin-bottom: 5px;
+    }
+    
+    .post-meta {
+        font-size: 1em;
+        margin-bottom: 25px;
+    }
+
+    .post-excerpt {
+        font-family: Georgia, 'Times New Roman', Times, serif; 
+        font-size: 2.1em;
+        line-height: 1.9;
+        text-align: justify; /* This is the key change for the straight edges */
+    }
+    
+    .read-more {
+        display: inline-block;
+        margin-top: 20px;
+        font-size: 1em;
+        font-family: sans-serif; /* Keep 'Read More' in a sans-serif for contrast */
+    }
+
+  
+    #para {
+        padding: 100px 50px; 
+        background-color: #f7f7f7; /* Light gray background */
+    }
+
+    .para-content {
+        text-align: center;
+    }
+
+    .para-content h2 {
+        font-family: 'Times New Roman', Times, serif;
+        font-size: 3em; 
+        font-weight: normal; 
+        margin-bottom: 20px;
+    }
+
+    .para-content p {
+        font-size: 1.1em;
+        max-width: 600px;
+        margin: 0 auto 35px auto;
+    }
+
+    
+    .subscribe-form {
+        display: flex; 
+        flex-direction: row; 
+        justify-content: center; 
+        align-items: stretch; 
+        max-width: 650px;
+        margin: 0 auto;
+    }
+
+    .subscribe-form input[type="email"] {
+        flex-grow: 1; 
+        padding: 15px 20px;
+        margin-right: 30px; 
+        border: 1px solid #ccc;
+        border-right: none;
+        font-size: 1em;
+        height: 55px; 
+        box-sizing: border-box;
+    }
+
+    .subscribe-form button[type="submit"] {
+        width: 150px;
+        padding: 0;
+        background-color: transparent; 
+        color: #333;
+        border: 1px solid #5e11b7;
+        font-size: 1em;
+        font-weight: normal;
+        text-transform: none;
+        height: 55px;
+        box-sizing: border-box;
+    }
+}
+}
